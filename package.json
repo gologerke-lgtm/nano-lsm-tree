@@ -1,0 +1,12 @@
+{
+  "name": "nano-lsm-tree",
+  "version": "1.0.0",
+  "description": "Zero-dependency Log-Structured Merge-Tree (LSM) storage engine with MemTable, Bloom filters, sparse-indexed SSTables, and compaction",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test",
+    "bench": "node bench.js"
+  },
+  "license": "MIT"
+}
